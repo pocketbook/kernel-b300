@@ -1,0 +1,8 @@
+comment "USB Miscellaneous drivers"
+
+config USB_QUECTEL
+  tristate "QUECTEL ec200t Configuration ttyUSB "
+   depends on USB 
+   default m
+     help
+       Enable this to support QUECTEL  for ttyUSB 

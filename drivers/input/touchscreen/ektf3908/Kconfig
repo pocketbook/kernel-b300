@@ -1,0 +1,10 @@
+#
+# Focaltech Touchscreen driver configuration
+#
+
+config TOUCHSCREEN_EKTH3908
+    tristate "Elan ektH3908 Touchscreen"
+    default n
+    help
+      Say Y here if you have Elan ektH3908 touch panel.
+      If unsure, say N.

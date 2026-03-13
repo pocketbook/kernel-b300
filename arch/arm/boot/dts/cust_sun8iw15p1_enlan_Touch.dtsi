@@ -1,0 +1,17 @@
+/*
+ * Copyright (C) 2014 Ricoh Electronic Devices Co., Ltd. - http://www.rioch.com/LSI
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License version 2 as
+ * published by the Free Software Foundation.
+ */
+/* elan start */
+&twi0 {
+  elan@10 {
+    compatible = "elan,ekth3500";
+    reg = <0x10>;
+    elan,irq-gpio = <&r_pio PL 9 6 0 0 0>;
+    elan,reset-gpio = <&pio PH 9 1 1 1 1>;
+   };
+};
+/* elan end */

@@ -1,0 +1,25 @@
+/*
+ * Copyright (C) 2014 Ricoh Electronic Devices Co., Ltd. - http://www.rioch.com/LSI
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License version 2 as
+ * published by the Free Software Foundation.
+ */
+
+/*
+ * Integrated Power Management Chip
+ * http://www.ricoh.com/LSI/product_pmic/multiple-pmu/rc5t619/
+ */
+/* focaltech start */
+&twi0 {
+   focaltech@38 { 
+   compatible = "focaltech,fts";
+   reg = <0x38>;
+   focaltech,reset-gpio = <&pio PH 9 1 1 1 1>;
+   focaltech,irq-gpio = <&r_pio PL 9 6 0 0 0>;
+   focaltech,max-touch-number = <10>;
+   focaltech,display-coords = <0 0 1448 1072>;
+   };
+};
+/* focaltech end */
+

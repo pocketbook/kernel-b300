@@ -1,0 +1,8 @@
+#
+# Allwinner sunxi-gpio0 driver.
+#
+config WORK_LED
+    tristate "work led gpio"
+    default y
+    help
+      This enables support for the work gpio

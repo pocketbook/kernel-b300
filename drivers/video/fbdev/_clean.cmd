@@ -1,0 +1,1 @@
+del sunxi\*.o.cmd sunxi\*.o

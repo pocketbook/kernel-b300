@@ -1,0 +1,8 @@
+---- level_irq_udelay Matches (7 in 2 files) ----
+Cyttsp4_core.c:	udelay(cd->cpdata->level_irq_udelay);
+Cyttsp4_core.c:	dev_dbg(dev, "%s: initialize threaded irq=%d,irq_udelay=%d\n", __func__, cd->irq,cd->cpdata->level_irq_udelay);
+Cyttsp4_core.c:	if (cd->cpdata->level_irq_udelay > 0)
+Cyttsp4_devtree.c:	rc = of_property_read_u32(core_node, "cy,level_irq_udelay", &value);
+Cyttsp4_devtree.c:		pdata->level_irq_udelay = value;
+Cyttsp4_devtree.c:	pr_debug("%s: irq_gpio:%d" " rst_gpio:%d level_irq_udelay:%d\n"
+Cyttsp4_devtree.c:		pdata->irq_gpio, pdata->rst_gpio, pdata->level_irq_udelay,
